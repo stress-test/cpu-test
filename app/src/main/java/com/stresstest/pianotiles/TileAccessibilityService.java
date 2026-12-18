@@ -132,7 +132,7 @@ public class TileAccessibilityService extends AccessibilityService {
 
         int sensitivity = getSharedPreferences("bot", MODE_PRIVATE)
                 .getInt("threshold", 42);
-        sensitivity = Math.max(30, Math.min(78, sensitivity));
+        sensitivity = Math.max(30, Math.min(60, sensitivity));
         int y0 = (int)(height * SCAN_TOP);
         int y1 = (int)(height * SCAN_BOTTOM);
         int minRun = Math.max(10, (int)(height * 0.025f));
