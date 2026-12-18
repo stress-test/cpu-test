@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.stresstest.pianotiles'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.stresstest.pianotiles'
+        minSdk 30
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
